@@ -6,6 +6,7 @@
 	}
 
 	document.querySelectorAll( '#content pre' ).forEach( ( pre ) => { // eslint-disable-line mediawiki/no-nodelist-unsupported-methods
+		pre.classList.add( 'pretoclip-pre' );
 		if ( !pre.getAttribute( 'tabindex' ) ) {
 			pre.setAttribute( 'tabindex', '0' );
 		}
