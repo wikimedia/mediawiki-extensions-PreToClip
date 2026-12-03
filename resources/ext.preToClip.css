@@ -3,6 +3,17 @@
 	display: none;
 }
 
+.pretoclip-pre {
+	position: relative;
+}
+
+.pretoclip-pre > .pretoclip-copy-button {
+	position: absolute;
+	top: 0;
+	right: 0;
+	margin: 0;
+}
+
 pre:hover .pretoclip-copy-button,
 pre:active .pretoclip-copy-button,
 pre:focus .pretoclip-copy-button {
