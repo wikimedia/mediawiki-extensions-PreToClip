@@ -1,8 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"pretoclip-button-label": "نقل کرو"
+	"pretoclip-desc": "PRE ٹیگاں دا مواد کلپ بورڈ وچ نقل کرݨ ݙیندا ہے",
+	"pretoclip-button-label": "نقل کرو",
+	"pretoclip-button-tooltip": "مواد کلپ بورڈ تے نقل کرو",
+	"pretoclip-button-notification-text": "مواد کلپ بورڈ وچ نقل تھی ڳیا ہے"
 }
